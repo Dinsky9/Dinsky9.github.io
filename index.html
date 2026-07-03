@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Portfolio Dinsky</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Dinsky</div>
+            <ul>
+                <li><a href="#hero" data-i18n="nav-home">Accueil</a></li>
+                <li><a href="#about" data-i18n="nav-about">À propos</a></li>
+                <li><a href="#skills" data-i18n="nav-skills">Compétences</a></li>
+                <li><a href="#projects" data-i18n="nav-projects">Projets</a></li>
+                <li><a href="#contact" data-i18n="nav-contact">Contact</a></li>
+            </ul>
+            <div class="lang-selector">
+                <button class="lang-btn active" data-lang="fr">
+                    <svg class="flag-icon" viewBox="0 0 32 24" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="10.667" height="24" x="0" fill="#0064bf"/>
+                        <rect width="10.667" height="24" x="10.667" fill="#fff"/>
+                        <rect width="10.667" height="24" x="21.333" fill="#ef4135"/>
+                    </svg>
+                    FR
+                </button>
+                <button class="lang-btn" data-lang="en">
+                    <svg class="flag-icon" viewBox="0 0 32 24" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="32" height="24" fill="#b22234"/>
+                        <rect y="2" width="32" height="2" fill="#fff"/>
+                        <rect y="6" width="32" height="2" fill="#fff"/>
+                        <rect y="10" width="32" height="2" fill="#fff"/>
+                        <rect y="14" width="32" height="2" fill="#fff"/>
+                        <rect y="18" width="32" height="2" fill="#fff"/>
+                        <rect y="22" width="32" height="2" fill="#fff"/>
+                        <rect width="14" height="10" fill="#005b96"/>
+                        <circle cx="3" cy="2" r="1" fill="#fff"/>
+                        <circle cx="7" cy="2" r="1" fill="#fff"/>
+                        <circle cx="11" cy="2" r="1" fill="#fff"/>
+                        <circle cx="5" cy="5" r="1" fill="#fff"/>
+                        <circle cx="9" cy="5" r="1" fill="#fff"/>
+                    </svg>
+                    EN
+                </button>
+                <button class="lang-btn" data-lang="es">
+                    <svg class="flag-icon" viewBox="0 0 32 24" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="32" height="24" fill="#c60b1e"/>
+                        <rect y="6" width="32" height="12" fill="#ffc400"/>
+                    </svg>
+                    ES
+                </button>
+                <button class="lang-btn" data-lang="ht">
+                    <svg class="flag-icon" viewBox="0 0 32 24" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="32" height="12" fill="#006fb9"/>
+                        <rect y="12" width="32" height="12" fill="#d80027"/>
+                        <rect x="10" y="6" width="12" height="12" rx="3" fill="#fff"/>
+                        <path d="M16 7c-1 0-2 1-2 2v4c0 1 1 2 2 2s2-1 2-2v-4c0-1-1-2-2-2z" fill="#006fb9"/>
+                        <rect x="14.5" y="9" width="3" height="6" fill="#006fb9"/>
+                        <path d="M11 9.5h10" stroke="#006fb9" stroke-width="0.8"/>
+                        <path d="M11 12.5h10" stroke="#006fb9" stroke-width="0.8"/>
+                        <path d="M11 15.5h10" stroke="#006fb9" stroke-width="0.8"/>
+                    </svg>
+                    HT
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <div class="hero-grid">
+            <div class="hero-content">
+                <p class="eyebrow" data-i18n="hero-tag">Data Analyst • Économie • Développement International</p>
+                <h1 data-i18n="hero-title">Économie, Analyse de Données & Relations Internationales</h1>
+                <h2 data-i18n="hero-subtitle">Je transforme l'information en solutions concrètes pour le développement local.</h2>
+                <p data-i18n="hero-description">Je combine recherche de terrain, analyse économique et compétences techniques pour appuyer des projets d'impact, des ONG et des initiatives agro-industrielles.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn" data-i18n="hero-btn-projects">Explorer les projets</a>
+                    <a href="cv.html" class="btn btn-secondary" data-i18n="hero-btn-cv">Télécharger le CV</a>
+                </div>
+            </div>
+            <div class="hero-card">
+                <div class="avatar">D</div>
+                <h3 data-i18n="hero-card-title">Axes de travail</h3>
+                <ul>
+                    <li data-i18n="hero-card-item-1">Analyse de données et visualisation</li>
+                    <li data-i18n="hero-card-item-2">Études de faisabilité et planification</li>
+                    <li data-i18n="hero-card-item-3">Recherche terrain et coordination de projets</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2 data-i18n="about-title"><span class="section-icon">✦</span> À Propos de Moi</h2>
+        <div class="about-grid">
+            <div class="about-card">
+                <p data-i18n="about-text">Je suis actuellement en formation pour le Google Data Analytics Professional Certificate et je développe des compétences solides en économie, en recherche et en analyse de données. Mon objectif est d'appliquer ces compétences à des projets de développement local et à des organisations à impact, avec un focus particulier sur le Nord du pays.</p>
+            </div>
+            <div class="about-card">
+                <h3 data-i18n="about-subtitle">Expérience & Formation</h3>
+                <ul>
+                    <li data-i18n="about-item-1">Formation continue en analyse de données et outils de business intelligence</li>
+                    <li data-i18n="about-item-2">Expérience en études de faisabilité et coordination de projets</li>
+                    <li data-i18n="about-item-3">Approche orientée impact, recherche terrain et développement local</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2 data-i18n="skills-title"><span class="section-icon">⚙</span> Compétences Clés</h2>
+        <div class="skills-container">
+            <div class="skill-category">
+                <h3 data-i18n="skill-category-1-title">Analyse de Données & IT</h3>
+                <ul>
+                    <li data-i18n="skill-1-1">Nettoyage, analyse et visualisation de données</li>
+                    <li data-i18n="skill-1-2">Outils Google Data Analytics (SQL, Tableurs, Reporting)</li>
+                    <li data-i18n="skill-1-3">OSINT & Audit Réseau (Kali Linux, Nmap)</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3 data-i18n="skill-category-2-title">Économie & Gestion de Projet</h3>
+                <ul>
+                    <li data-i18n="skill-2-1">Élaboration de plans d'affaires pour des initiatives agro-industrielles</li>
+                    <li data-i18n="skill-2-2">Études de faisabilité financière et stratégique</li>
+                    <li data-i18n="skill-2-3">Méthodologie et coordination d'enquêtes de terrain</li>
+                    <li data-i18n="skill-2-4">Analyse de marché et appui au développement local</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2 data-i18n="projects-title"><span class="section-icon">▣</span> Projets Récents</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <h3 data-i18n="project-title-1">Unité de Transformation Agro-industrielle (Milot)</h3>
+                <p data-i18n="project-desc-1">Élaboration d'un plan d'affaires complet et d'une étude de faisabilité financière pour la transformation du manioc et de la banane en produits à valeur ajoutée.</p>
+                <span class="tag" data-i18n="project-tag-1">Analyse Financière</span>
+                <span class="tag" data-i18n="project-tag-2">Entrepreneuriat</span>
+            </div>
+            <div class="project-card">
+                <h3 data-i18n="project-title-2">Étude de Terrain & Enquête Démographique</h3>
+                <p data-i18n="project-desc-2">Conception et réalisation d'une enquête ciblant 10 % de la population locale avec une équipe de 10 enquêteurs pour analyser les défis économiques et sociaux.</p>
+                <span class="tag" data-i18n="project-tag-3">Recherche de Terrain</span>
+                <span class="tag" data-i18n="project-tag-4">Gestion d'Équipe</span>
+            </div>
+            <div class="project-card">
+                <h3 data-i18n="project-title-3">Projet Data Analytics</h3>
+                <p data-i18n="project-desc-3">Mise en place d'un workflow de nettoyage, d'analyse et de visualisation de données pour illustrer des insights clairs et actionnables.</p>
+                <span class="tag" data-i18n="project-tag-5">Data Analytics</span>
+                <span class="tag" data-i18n="project-tag-6">SQL / Tableau</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="contact-panel">
+            <h2 data-i18n="contact-title"><span class="section-icon">✉</span> Travaillons Ensemble</h2>
+            <p data-i18n="contact-subtitle">Ouvert aux opportunités au sein d'ONG, d'entreprises sociales ou de projets de développement local. N'hésitez pas à me contacter.</p>
+            <div class="contact-links">
+                <a href="cv.html" class="btn" data-i18n="contact-cv">Voir le CV</a>
+                <a href="#contact-form" class="btn btn-secondary" data-i18n="contact-message">Envoyer un message</a>
+            </div>
+            <form id="contact-form">
+                <input type="text" id="nom" data-i18n="contact-name-placeholder" placeholder="Votre Nom complet" required>
+                <input type="email" id="email" data-i18n="contact-email-placeholder" placeholder="Votre adresse Email" required>
+                <textarea id="message" data-i18n="contact-message-placeholder" placeholder="Votre message ou proposition..." required></textarea>
+                <button type="submit" class="btn" data-i18n="contact-submit">Envoyer le message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p data-i18n="footer-text">&copy; 2026 Dinsky. Tous droits réservés.</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
